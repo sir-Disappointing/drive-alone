@@ -131,7 +131,7 @@ const SIGN_NOTES = {
   C6: {
     short: "Gesloten voor auto's",
     meaning: "Gesloten voor motorvoertuigen op meer dan twee wielen. Motoren en brommers mogen er dus wel in.",
-    confuse: [{ code: "C12", diff: "C12 sluit álle motorvoertuigen uit, ook motoren en brommers." }],
+    confuse: [{ code: "C12", diff: "C12 sluit álle motorvoertuigen uit, dus ook motoren. Brommers zijn geen motorvoertuig en mogen er wel in." }],
     exam: true,
   },
   C7: {
@@ -140,7 +140,7 @@ const SIGN_NOTES = {
   },
   C12: {
     short: "Gesloten voor motorvoertuigen",
-    meaning: "Gesloten voor alle motorvoertuigen. Fietsers en voetgangers mogen er wel in.",
+    meaning: "Gesloten voor alle motorvoertuigen, zoals auto's en motoren. Fietsers, voetgangers en brommers mogen er wel in: een bromfiets is in de verkeersregels geen motorvoertuig.",
     confuse: [
       { code: "C1", diff: "C1 sluit alle voertuigen uit, dus ook fietsen." },
       { code: "C6", diff: "C6 sluit alleen motorvoertuigen op meer dan twee wielen uit." },
